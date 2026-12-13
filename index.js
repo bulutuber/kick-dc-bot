@@ -3,8 +3,8 @@ const WebSocket = require('ws');
 
 const client = new Client({ intents: [GatewayIntentBits.Guilds] });
 
-const KICK_CHATROOM_ID = 'BURAYA_KICK_ID_YAZ'; 
-const DISCORD_CHANNEL_ID = 'BURAYA_DISCORD_KANAL_ID_YAZ'; 
+const KICK_CHATROOM_ID = '28168898'; 
+const DISCORD_CHANNEL_ID = '1581454992819224666'; 
 
 client.once('ready', () => {
   // Botu aktif ama çevrimdışı (görünmez) moda alır
