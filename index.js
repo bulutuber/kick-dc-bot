@@ -46,4 +46,4 @@ function connectKick() {
   }, 30000);
 }
 
-client.login(process.env.MTU4MTQ1NjkwNjgzMTI3NDA2Nw.GsIZqO.kc2jTQFiPBf3o-VOH-U9dPFXhjfJ6MSLQdY7Ww);
+client.login(process.env.DISCORD_TOKEN);
